@@ -8,19 +8,33 @@ This textbook is designed for college freshmen with no prior programming experie
 
 ## Repository Contents
 
-- 📁 **Chapter x/** - All code examples from each chapter
-- 📁 **Chapter x/exercises/** - Starter code for end-of-chapter exercises
-- 📁 **Chapter x/data/** - Sample data sets used in chapters that use data sets
+- **`Chapter01/` through `Chapter11/`**: numbered listings and any data files used by the chapter
+- **`exercises/`**: starter files in chapters that provide them (for example, [Chapter 6 exercises](Chapter06/exercises))
+- **`Textbook/`**: the [e-book PDF](Textbook/From%20Data%20to%20AI%20%28ebook%29.pdf)
 
 ## Getting Started
 
-1. Clone or download this repository
-2. Each chapter's code is in its own folder with a README file
+Use Python 3.13 or later. Clone or download this repository and open a terminal
+in its root folder (the one containing `requirements.txt`). Create a virtual
+environment to keep the book's dependencies separate from other projects:
 
-## Requirements
+```sh
+python -m venv .venv
+```
 
-- Python 3.13 or higher
-- Libraries: pandas, requests, matplotlib, seaborn (full list in requirements.txt)
+Activate it with `source .venv/bin/activate` on macOS/Linux or
+`.\.venv\Scripts\Activate.ps1` in Windows PowerShell. Then install the
+dependencies and run the first Python example:
+
+```sh
+python -m pip install -r requirements.txt
+python Chapter01/Listing1-2.py
+```
+
+The example prints the first rows of [`students.csv`](Chapter01/students.csv).
+Run it from the repository root because it opens the CSV using the
+`Chapter01/students.csv` path. Files ending in `.txt` are listings to read,
+not Python scripts to run.
 
 ## License
 
